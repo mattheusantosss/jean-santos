@@ -1,0 +1,207 @@
+{% extends "base.html" %}
+{% block title %}Jean Santos — Landing Page{% endblock %}
+
+{% block content %}
+<span class="visually-hidden">Visitas: {{ total_visits }}</span>
+
+<div class="landing-page">
+  <!-- HeroSection -->
+  <section class="hero-section bg-primary text-primary-foreground ancient-texture">
+    <div class="container max-w-7xl relative z-10">
+      <div class="hero-grid">
+        <div class="space-y-4 space-y-md-6">
+          <div class="hero-logo">
+            <img
+              src="/static/img/logo-jean.png"
+              alt="Jean Santos Consultoria"
+              class="hero-logo-img"
+              width="280"
+              height="72"
+              decoding="async"
+              loading="eager"
+            >
+          </div>
+          <h1 class="hero-title text-gradient-gold">
+            Assuma o Trono da sua Casa: O Código Milenar para Governar sua Família, seu Tempo e suas Finanças.
+          </h1>
+          <p class="hero-lead">
+            Não se trata de trabalhar mais, mas de ocupar o lugar que já foi preparado para você. Saia do Egito da sobrevivência e acesse a mentalidade dos patriarcas para construir um legado inabalável.
+          </p>
+        </div>
+        <div class="hero-form-wrap">
+          <div class="hero-card">
+            <form id="hero-form" class="flex-col" novalidate>
+              <div class="form-field">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required autocomplete="name">
+              </div>
+              <div class="form-field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+              </div>
+              <div class="form-field">
+                <label for="whatsapp">WhatsApp</label>
+                <input type="tel" id="whatsapp" name="whatsapp" required autocomplete="tel">
+              </div>
+              <button type="submit" class="btn-accent">QUERO APRENDER ESSES PRINCÍPIOS</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PainSection -->
+  <section class="section-py bg-muted parchment-pattern ancient-border-top ancient-border-bottom relative">
+    <div class="container max-w-4xl text-center relative z-10">
+      <h2 class="pain-title">Você sente que a vida está <span class="italic">escorrendo pelos seus dedos?</span></h2>
+      <p class="pain-lead">
+        <strong>Você foi criado para ser o Tzadik (o Justo) da sua linhagem, mas hoje vive como um escravo no próprio reino. Você provê, mas não governa. Você professa a fé, mas não domina o território das suas finanças e das suas emoções. No silêncio da noite, o peso que você sente não é cansaço físico, é o chamado de um lugar vazio: o lugar de governo que você ainda não ocupou. Está na hora de parar de 'tentar fazer a conta fechar' e começar a estabelecer o decreto sobre a sua casa.</strong>
+      </p>
+      <div class="pain-box">
+        <h3>Conceito Chave</h3>
+        <p>
+          O verdadeiro problema não é a falta de dinheiro. É o <strong class="text-gold">Silêncio de Adão</strong>. É quando o homem se esconde atrás da rotina ou de uma "fé" que serve como desculpa para a irresponsabilidade.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SolutionSection -->
+  <section class="section-py solution-section ancient-border-top ancient-border-bottom relative">
+    <div class="container max-w-6xl relative z-10">
+      <h2 class="solution-title text-foreground">Governe com princípios claros.</h2>
+      <div class="cards-grid">
+        <div class="card-dark"><p>Sem teologia complicada.</p></div>
+        <div class="card-dark"><p>Sem promessas irreais.</p></div>
+        <div class="card-dark"><p>Apenas princípios aplicáveis no mundo real.</p></div>
+      </div>
+      <div class="solution-cta">
+        <button type="button" class="btn-gradient">ENTRAR NA COMUNIDADE GRATUITA</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- AuthoritySection -->
+  <section class="section-py bg-muted parchment-pattern ancient-border-top ancient-border-bottom relative">
+    <div class="container max-w-6xl relative z-10">
+      <div class="authority-grid">
+        <div class="authority-img">
+          <img
+            src="/static/img/jean%20carlos%20recorte%20%281%29.png"
+            alt="Jean Santos em ministração"
+            class="authority-photo"
+            width="800"
+            height="600"
+            decoding="async"
+            loading="lazy"
+          >
+        </div>
+        <div class="authority-content">
+          <div class="authority-frame">
+            <div class="authority-inner">
+              <h2>Jean Santos: O Guardião que Decifrou o Código do Governo.</h2>
+              <p>
+                Eu não sou apenas um administrador ou um teólogo. Sou um homem que aprendeu a ler os sinais do Eterno no meio da escassez. Minha história não começa em um palácio, mas em um Uno 96 vinho, onde a buzina só funcionava com o motor desligado, um símbolo perfeito de uma vida que tentava fazer barulho, mas não tinha tração.
+                <br><br>
+                Durante 15 anos de ministério e uma carreira no mercado financeiro de alta performance, eu entendi que o 'desgoverno' não é falta de sorte, é falta de Da'at (Conhecimento Aplicado). Quando a vida me testou com uma ferida de 12cm na coluna e meses de afastamento, não foi a sorte que sustentou minha casa, foi o Mishpath (a Justiça e o Plano) que eu havia construído através da Sabedoria Milenar.
+                <br><br>
+                Hoje, minha missão é simples: evitar que você leve 15 anos para aprender o que eu posso te ensinar em semanas. Eu traduzo os pergaminhos antigos em planilhas de governo, e a fé teológica em resultados financeiros reais. Eu ajudo homens a assumirem o trono que o deserto tentou roubar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SocialProofSection -->
+  <section class="section-py social-section ancient-border-top ancient-border-bottom relative overflow-hidden">
+    <div class="social-texture" aria-hidden="true"></div>
+    <div class="container max-w-6xl relative z-10">
+      <h2 class="social-title">Eles deixaram de ser Espectadores para se tornarem Governadores.</h2>
+      <div class="video-grid">
+        {% for n in range(1, 7) %}
+        <div class="video-card">
+          <div class="video-card-inner">
+            <div class="play-btn" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+          </div>
+          <p class="video-caption">Vídeo {{ n }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQSection -->
+  <section class="faq-section bg-muted parchment-pattern ancient-border-top ancient-border-bottom relative">
+    <div class="container max-w-4xl relative z-10">
+      <h2 class="faq-title">Perguntas Frequentes</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span>O que vou aprender?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-panel"><p class="text-muted-foreground">Sabedoria hebraica aplicada à liderança e organização.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span>É curso religioso?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-panel"><p class="text-muted-foreground">Não, são princípios bíblicos aplicados aos negócios.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span>Precisa ter conhecimento bíblico?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-panel"><p class="text-muted-foreground">Não, a linguagem é didática.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span>Promete prosperidade?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-panel"><p class="text-muted-foreground">Não, foca em decisões conscientes e responsáveis.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span>Como recebo o acesso?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-panel"><p class="text-muted-foreground">Via e-mail ou WhatsApp após o cadastro.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger">
+            <span>Há custo?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-panel"><p class="text-muted-foreground">Não, o objetivo é construir uma comunidade.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer bg-primary text-primary-foreground ancient-texture ancient-border-top relative overflow-hidden">
+    <div class="container max-w-6xl relative z-10">
+      <div class="footer-inner">
+        <h3 class="footer-tagline">Liderança começa pela forma como você governa a si mesmo.</h3>
+        <button type="button" class="btn-gradient">QUERO ACESSAR COMUNIDADE GRATUITA</button>
+        <div class="footer-legal">
+          <p>GIMAVE MEIOS DE PAGAMENTOS E INFORMAÇÕES LTDA | CNPJ 05.00000/0001-10</p>
+          <div class="footer-links">
+            <a href="#">Política de Privacidade</a>
+            <span aria-hidden="true">|</span>
+            <a href="#">Termos de Uso</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+{% endblock %}
